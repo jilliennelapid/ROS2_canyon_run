@@ -1,0 +1,40 @@
+[1.427s] Invoking command in '/home/student/a1_ws/src/py_publisher': PYTHONPATH=/home/student/a1_ws/build/py_publisher/prefix_override:/home/student/a1_ws/install/py_publisher/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/py_publisher build --build-base /home/student/a1_ws/build/py_publisher/build install --record /home/student/a1_ws/build/py_publisher/install.log --single-version-externally-managed
+[1.701s] running egg_info
+[1.701s] creating ../../build/py_publisher/py_publisher.egg-info
+[1.701s] writing ../../build/py_publisher/py_publisher.egg-info/PKG-INFO
+[1.703s] writing dependency_links to ../../build/py_publisher/py_publisher.egg-info/dependency_links.txt
+[1.703s] writing entry points to ../../build/py_publisher/py_publisher.egg-info/entry_points.txt
+[1.703s] writing requirements to ../../build/py_publisher/py_publisher.egg-info/requires.txt
+[1.703s] writing top-level names to ../../build/py_publisher/py_publisher.egg-info/top_level.txt
+[1.704s] writing manifest file '../../build/py_publisher/py_publisher.egg-info/SOURCES.txt'
+[1.706s] reading manifest file '../../build/py_publisher/py_publisher.egg-info/SOURCES.txt'
+[1.706s] adding license file 'LICENSE'
+[1.707s] writing manifest file '../../build/py_publisher/py_publisher.egg-info/SOURCES.txt'
+[1.707s] running build
+[1.707s] running build_py
+[1.708s] creating /home/student/a1_ws/build/py_publisher/build
+[1.708s] creating /home/student/a1_ws/build/py_publisher/build/lib
+[1.708s] creating /home/student/a1_ws/build/py_publisher/build/lib/py_publisher
+[1.708s] copying py_publisher/__init__.py -> /home/student/a1_ws/build/py_publisher/build/lib/py_publisher
+[1.708s] copying py_publisher/publisher_node.py -> /home/student/a1_ws/build/py_publisher/build/lib/py_publisher
+[1.708s] running install
+[1.719s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[1.719s]   warnings.warn(
+[1.720s] running install_lib
+[1.721s] creating /home/student/a1_ws/install/py_publisher/lib/python3.10/site-packages/py_publisher
+[1.721s] copying /home/student/a1_ws/build/py_publisher/build/lib/py_publisher/__init__.py -> /home/student/a1_ws/install/py_publisher/lib/python3.10/site-packages/py_publisher
+[1.721s] copying /home/student/a1_ws/build/py_publisher/build/lib/py_publisher/publisher_node.py -> /home/student/a1_ws/install/py_publisher/lib/python3.10/site-packages/py_publisher
+[1.722s] byte-compiling /home/student/a1_ws/install/py_publisher/lib/python3.10/site-packages/py_publisher/__init__.py to __init__.cpython-310.pyc
+[1.722s] byte-compiling /home/student/a1_ws/install/py_publisher/lib/python3.10/site-packages/py_publisher/publisher_node.py to publisher_node.cpython-310.pyc
+[1.723s] running install_data
+[1.724s] creating /home/student/a1_ws/install/py_publisher/share/ament_index
+[1.724s] creating /home/student/a1_ws/install/py_publisher/share/ament_index/resource_index
+[1.724s] creating /home/student/a1_ws/install/py_publisher/share/ament_index/resource_index/packages
+[1.724s] copying resource/py_publisher -> /home/student/a1_ws/install/py_publisher/share/ament_index/resource_index/packages
+[1.724s] copying package.xml -> /home/student/a1_ws/install/py_publisher/share/py_publisher
+[1.724s] running install_egg_info
+[1.726s] Copying ../../build/py_publisher/py_publisher.egg-info to /home/student/a1_ws/install/py_publisher/lib/python3.10/site-packages/py_publisher-0.0.0-py3.10.egg-info
+[1.727s] running install_scripts
+[1.756s] Installing talker script to /home/student/a1_ws/install/py_publisher/lib/py_publisher
+[1.756s] writing list of installed files to '/home/student/a1_ws/build/py_publisher/install.log'
+[1.788s] Invoked command in '/home/student/a1_ws/src/py_publisher' returned '0': PYTHONPATH=/home/student/a1_ws/build/py_publisher/prefix_override:/home/student/a1_ws/install/py_publisher/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/py_publisher build --build-base /home/student/a1_ws/build/py_publisher/build install --record /home/student/a1_ws/build/py_publisher/install.log --single-version-externally-managed

@@ -1,0 +1,28 @@
+[0.458s] Invoking command in '/home/student/a1_ws/src/py_publisher': PYTHONPATH=/home/student/a1_ws/build/py_publisher/prefix_override:/home/student/a1_ws/install/py_publisher/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/py_publisher build --build-base /home/student/a1_ws/build/py_publisher/build install --record /home/student/a1_ws/build/py_publisher/install.log --single-version-externally-managed
+[0.617s] running egg_info
+[0.617s] writing ../../build/py_publisher/py_publisher.egg-info/PKG-INFO
+[0.618s] writing dependency_links to ../../build/py_publisher/py_publisher.egg-info/dependency_links.txt
+[0.618s] writing entry points to ../../build/py_publisher/py_publisher.egg-info/entry_points.txt
+[0.620s] writing requirements to ../../build/py_publisher/py_publisher.egg-info/requires.txt
+[0.620s] writing top-level names to ../../build/py_publisher/py_publisher.egg-info/top_level.txt
+[0.621s] reading manifest file '../../build/py_publisher/py_publisher.egg-info/SOURCES.txt'
+[0.621s] adding license file 'LICENSE'
+[0.622s] writing manifest file '../../build/py_publisher/py_publisher.egg-info/SOURCES.txt'
+[0.622s] running build
+[0.622s] running build_py
+[0.623s] copying py_publisher/node_sense.py -> /home/student/a1_ws/build/py_publisher/build/lib/py_publisher
+[0.623s] running install
+[0.623s] running install_lib
+[0.623s] copying /home/student/a1_ws/build/py_publisher/build/lib/py_publisher/node_sense.py -> /home/student/a1_ws/install/py_publisher/lib/python3.10/site-packages/py_publisher
+[0.623s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[0.623s]   warnings.warn(
+[0.624s] byte-compiling /home/student/a1_ws/install/py_publisher/lib/python3.10/site-packages/py_publisher/node_sense.py to node_sense.cpython-310.pyc
+[0.625s] running install_data
+[0.625s] running install_egg_info
+[0.626s] removing '/home/student/a1_ws/install/py_publisher/lib/python3.10/site-packages/py_publisher-0.0.0-py3.10.egg-info' (and everything under it)
+[0.626s] Copying ../../build/py_publisher/py_publisher.egg-info to /home/student/a1_ws/install/py_publisher/lib/python3.10/site-packages/py_publisher-0.0.0-py3.10.egg-info
+[0.627s] running install_scripts
+[0.644s] Installing movement script to /home/student/a1_ws/install/py_publisher/lib/py_publisher
+[0.644s] Installing publisher_node script to /home/student/a1_ws/install/py_publisher/lib/py_publisher
+[0.645s] writing list of installed files to '/home/student/a1_ws/build/py_publisher/install.log'
+[0.670s] Invoked command in '/home/student/a1_ws/src/py_publisher' returned '0': PYTHONPATH=/home/student/a1_ws/build/py_publisher/prefix_override:/home/student/a1_ws/install/py_publisher/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/py_publisher build --build-base /home/student/a1_ws/build/py_publisher/build install --record /home/student/a1_ws/build/py_publisher/install.log --single-version-externally-managed

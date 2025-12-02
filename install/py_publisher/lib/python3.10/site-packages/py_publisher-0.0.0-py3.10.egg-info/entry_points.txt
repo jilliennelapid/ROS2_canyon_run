@@ -1,0 +1,4 @@
+[console_scripts]
+movement = py_publisher.node_sense:main
+publisher_node = py_publisher.publisher_node:main
+

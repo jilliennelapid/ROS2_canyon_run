@@ -1,0 +1,7 @@
+/usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+  warnings.warn(
+  File "/home/student/a1_ws/install/py_publisher/lib/python3.10/site-packages/py_publisher/node_sense.py", line 63
+    self.get_logger().info('
+                           ^
+SyntaxError: unterminated string literal (detected at line 63)
+
